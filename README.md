@@ -1,114 +1,43 @@
-<p align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&amp;height=210&amp;color=0:0D1117,45:164E63,100:06B6D4&amp;text=K%20DHANUNJAYA&amp;fontSize=56&amp;fontColor=FFFFFF&amp;stroke=22D3EE&amp;strokeWidth=1&amp;desc=DATA%20%2F%20DASHBOARDS%20%2F%20DISCOVERY&amp;descSize=15&amp;descAlignY=72" alt="K Dhanunjaya — Data, Dashboards, Discovery" />
-</p>
+# K Dhanunjaya
 
-<h3 align="center">Data Analytics · SQL · Power BI · Tableau</h3>
+**Aspiring Data Analyst · Hyderabad, India**  
+[LinkedIn](https://www.linkedin.com/in/dhanunjayak/) · [Email](mailto:dhanunjayak14@gmail.com) · [All repositories](https://github.com/dhanunjaya-kd?tab=repositories)
 
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=2800&amp;pause=1400&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=SQL+%E2%86%92+Data+Models+%E2%86%92+Power+BI;Railway+Demand+%26+Capacity;Power+BI+%26+Tableau" alt="SQL, Power BI and Tableau for railway analytics" />
-</p>
+I use SQL to investigate business questions and Power BI and Tableau to show what I find. I’m especially interested in how the way we define a metric changes the story a dashboard tells.
 
-<p align="center">
-<a href="https://www.linkedin.com/in/dhanunjayak/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge" alt="Connect on LinkedIn" /></a>
-<a href="mailto:dhanunjayak14@gmail.com"><img src="https://img.shields.io/badge/LET%27S_TALK-155E75?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email me" /></a>
-<a href="https://github.com/dhanunjaya-kd?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_MY_WORK-21262D?style=for-the-badge&amp;logo=github&amp;logoColor=22D3EE" alt="Explore my repositories" /></a>
-</p>
+## Railway demand and capacity
 
+**What does overall seat occupancy miss about waitlisted passengers?** I explored this question by comparing occupancy across travel classes and seasons, then tracking what happened to passengers who started on the waitlist.
 
-## About me
+[![Tableau heatmap comparing seat occupancy by travel class and season](https://raw.githubusercontent.com/dhanunjaya-kd/irctc-analytics/main/tableau/screenshots/02_demand_capacity.png)](https://github.com/dhanunjaya-kd/irctc-analytics/blob/main/tableau/screenshots/README.md)
 
-I'm **K Dhanunjaya**, an aspiring Data Analyst based in India. I use SQL, Power BI, and Tableau to turn business questions into clear analyses and dashboards across customers, products, sales, and territories.
+Across **768 simulated train runs**, weighted seat occupancy was **73.5%**. Of the **36,876** passengers initially on the waitlist, **7,087 (19.2%)** ended up with a confirmed booking or a Reservation Against Cancellation (RAC) ticket.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<strong>What I build</strong><br><br>
-Business dashboards · KPI reports<br>
-SQL analyses · Relational data models
-</td>
-<td width="50%" valign="top">
-<strong>What I'm exploring</strong><br><br>
-Advanced DAX · Python for analysis<br>
-Market data · Time-series visualization
-</td>
-</tr>
-</table>
+I counted an RAC passenger as half a seat for occupancy, but as a cleared waitlist entry when measuring passenger outcomes. I checked all **31 Tableau metrics** against the project’s reference values.
 
+*This independent case study uses synthetic data. The figures describe the simulation only.*
 
-## Featured project
+[Explore the analysis](https://github.com/dhanunjaya-kd/irctc-analytics) · [Power BI report](https://github.com/dhanunjaya-kd/irctc-analytics/blob/main/power_bi/screenshots/IRCTC_Portfolio.pdf) · [Tableau dashboards](https://github.com/dhanunjaya-kd/irctc-analytics/blob/main/tableau/screenshots/README.md)
 
-### IRCTC Railway Analytics
+## More analytics projects
 
-An analysis of seat utilisation, passenger waitlists, and booking demand using PostgreSQL and Python, with Power BI and Tableau dashboards built on shared KPI definitions.
+### [Pharma sales and prescriptions](https://github.com/dhanunjaya-kd/Pharma-Sales-Prescription-Analytics)
 
-| Measure | Project result |
-| :--- | :--- |
-| Sample coverage | **768 simulated runs** drawn from 19,708 scheduled runs |
-| Weighted seat occupancy | **73.5%** across all travel classes |
-| Waitlist outcome | **7,087 of 36,876 passengers (19.2%)** finished confirmed or RAC |
+Which territories and medical specialities accounted for the most revenue? I used SQLite and Power BI to compare sales by product, territory and doctor speciality. Hyderabad led the territories in the dataset, and neurologists accounted for the most revenue among specialities. [View the dashboard](https://github.com/dhanunjaya-kd/Pharma-Sales-Prescription-Analytics/blob/main/05_Screenshots/DASHBOARD.png)
 
-*Based on synthetic booking and train data; these results describe the simulation.*
+### E-commerce sales and customer behaviour
 
-**Power BI · Operating overview**
+I analysed over 100,000 transactions from the Brazilian Olist dataset in PostgreSQL. The Power BI report lets readers compare monthly revenue, payment methods and customer growth across regions.
 
-[![Power BI overview of bookings, passenger demand, occupancy and cancellations](https://raw.githubusercontent.com/dhanunjaya-kd/irctc-analytics/main/power_bi/screenshots/01_overview.png)](https://github.com/dhanunjaya-kd/irctc-analytics/blob/main/power_bi/screenshots/README.md)
+[SQL analysis](https://github.com/dhanunjaya-kd/ecommerce-sql-analysis) · [Power BI dashboard](https://github.com/dhanunjaya-kd/ecommerce-powerbi-dashboard)
 
-**Tableau · Demand and capacity**
+### [MarketEdge · Backtest analysis](https://github.com/dhanunjaya-kd/marketedge-powerbi-dashboard)
 
-[![Tableau dashboard comparing seat occupancy by season and travel class](https://raw.githubusercontent.com/dhanunjaya-kd/irctc-analytics/main/tableau/screenshots/02_demand_capacity.png)](https://github.com/dhanunjaya-kd/irctc-analytics/blob/main/tableau/screenshots/README.md)
+I used Power Query and DAX to analyse 505 historical backtest outcomes and 590 signal records. The two sources overlap, so I kept their totals separate and flagged 119 potential repeats for review. The report covers historical simulations only.
 
-The Tableau validation dashboard reconciles **31/31 KPIs** and **11/11 table row counts** against reference values.
+## Tools I use
 
-[Full project](https://github.com/dhanunjaya-kd/irctc-analytics) · [Power BI gallery](https://github.com/dhanunjaya-kd/irctc-analytics/blob/main/power_bi/screenshots/README.md) · [Power BI setup](https://github.com/dhanunjaya-kd/irctc-analytics/blob/main/power_bi/README.md) · [Tableau gallery](https://github.com/dhanunjaya-kd/irctc-analytics/blob/main/tableau/screenshots/README.md) · [Tableau workbook (.twbx)](https://github.com/dhanunjaya-kd/irctc-analytics/blob/main/tableau/portfolio_dashboard/IRCTC_Portfolio_KPI_View.twbx)
+- **Data preparation and analysis** — SQL (PostgreSQL, SQLite), Excel, Power Query, Python
+- **Reporting and validation** — Power BI, DAX, Tableau, dimensional modelling, KPI reconciliation
 
-## Toolkit
-
-<p><strong>Analyse &amp; model</strong></p>
-<p>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite" />
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge" alt="Excel" />
-<img src="https://img.shields.io/badge/Data_Modeling-164E63?style=for-the-badge" alt="Data modeling" />
-</p>
-<p><strong>Visualise &amp; explain</strong></p>
-<p>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge" alt="Power BI" />
-<img src="https://img.shields.io/badge/Tableau-1F77B4?style=for-the-badge" alt="Tableau" />
-<img src="https://img.shields.io/badge/DAX-155E75?style=for-the-badge" alt="DAX" />
-<img src="https://img.shields.io/badge/KPI_Dashboards-0E7490?style=for-the-badge" alt="KPI dashboards" />
-</p>
-<p><strong>Build &amp; document</strong></p>
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-21262D?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
-</p>
-
-<details>
-<summary><strong>Currently learning</strong></summary>
-<br>
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Learning Python" />
-<img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="Learning pandas" />
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&amp;logo=jupyter&amp;logoColor=white" alt="Learning Jupyter" />
-<img src="https://img.shields.io/badge/Advanced_DAX-155E75?style=for-the-badge" alt="Learning advanced DAX" />
-</p>
-<p>Deepening my skills in data preparation, exploratory analysis, and DAX calculations.</p>
-</details>
-
-
-<p align="center"><strong>Have a business question worth exploring?</strong></p>
-<h3 align="center">Let's talk data.</h3>
-<p align="center">Analytics · Business Intelligence · Market Data Visualization</p>
-<p align="center">
-<a href="https://www.linkedin.com/in/dhanunjayak/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="mailto:dhanunjayak14@gmail.com"><img src="https://img.shields.io/badge/EMAIL_ME-155E75?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email me" /></a>
-</p>
-
-<h3 align="center">GitHub contribution streak</h3>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=dhanunjaya-kd&amp;theme=transparent&amp;hide_border=true&amp;ring=22D3EE&amp;fire=22D3EE&amp;currStreakNum=22D3EE&amp;sideNums=60A5FA&amp;currStreakLabel=22D3EE&amp;dates=8B949E&amp;sideLabels=8B949E&amp;stroke=30363D&amp;card_width=550&amp;v=2" alt="Dhanunjaya’s current and longest GitHub contribution streaks" />
-</p>
-
-<p align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:164E63,100:06B6D4&amp;height=90&amp;section=footer" alt="" />
-</p>
+I’m also building [EquityLens](https://github.com/dhanunjaya-kd/equitylens), a desktop app for comparing companies and funds across Indian and US markets.
