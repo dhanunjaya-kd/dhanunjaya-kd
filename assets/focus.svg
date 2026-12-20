@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="40" viewBox="0 0 560 40" font-family="Segoe UI, Arial, sans-serif">
+<title>SQL, data models and dashboards</title>
+<style>
+text{font:600 19px Consolas,monospace;fill:#0891b2}
+@media(prefers-color-scheme:dark){text{fill:#22d3ee}}
+@keyframes blink{50%{opacity:0}}
+@keyframes reveal{0%{width:0}18%,31%{width:100%}33%,100%{width:0}}
+@keyframes cycle{0%,32%{opacity:1}33%,100%{opacity:0}}
+@keyframes move{0%{transform:translateX(0)}18%,31%{transform:translateX(var(--w))}33%,100%{transform:translateX(0)}}
+.cursor{animation:blink 1s steps(1) infinite}
+.clip{width:0;animation:reveal 13.5s steps(40) var(--delay) infinite}
+.caret{animation:move 13.5s steps(40) var(--delay) infinite}
+.row{opacity:0;animation:cycle 13.5s linear var(--delay) infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}#first{opacity:1}.clip{width:100%}.caret{opacity:0}}
+</style><svg x="98.5" width="368" height="40" style="--delay:0.0s;--w:363px"><defs><clipPath id="t0"><rect class="clip" height="40"/></clipPath></defs><g class="row" id="first"><text clip-path="url(#t0)" y="26" textLength="363" lengthAdjust="spacingAndGlyphs">SQL + Python → Power BI + Tableau</text><g class="caret"><rect class="cursor" x="0" y="9" width="2" height="22" fill="#06b6d4"/></g></g></svg><svg x="87.5" width="390" height="40" style="--delay:4.5s;--w:385px"><defs><clipPath id="t1"><rect class="clip" height="40"/></clipPath></defs><g class="row" id="next1"><text clip-path="url(#t1)" y="26" textLength="385" lengthAdjust="spacingAndGlyphs">IRCTC · Railway demand and capacity</text><g class="caret"><rect class="cursor" x="0" y="9" width="2" height="22" fill="#06b6d4"/></g></g></svg><svg x="104.0" width="357" height="40" style="--delay:9.0s;--w:352px"><defs><clipPath id="t2"><rect class="clip" height="40"/></clipPath></defs><g class="row" id="next2"><text clip-path="url(#t2)" y="26" textLength="352" lengthAdjust="spacingAndGlyphs">MarketEdge · Trading performance</text><g class="caret"><rect class="cursor" x="0" y="9" width="2" height="22" fill="#06b6d4"/></g></g></svg>
+</svg>

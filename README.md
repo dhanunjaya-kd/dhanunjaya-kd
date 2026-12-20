@@ -1,11 +1,11 @@
 <p align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&amp;height=210&amp;color=0:0D1117,45:164E63,100:06B6D4&amp;text=K%20DHANUNJAYA&amp;fontSize=56&amp;fontColor=FFFFFF&amp;stroke=22D3EE&amp;strokeWidth=1&amp;desc=DATA%20%2F%20DASHBOARDS%20%2F%20DISCOVERY&amp;descSize=15&amp;descAlignY=72" alt="K Dhanunjaya — Data, Dashboards, Discovery" />
+  <img width="100%" src="assets/banner.svg" alt="K Dhanunjaya — Data, Dashboards, Discovery" />
 </p>
 
-<h3 align="center">Data Analytics · SQL · Power BI · Tableau</h3>
+<h3 align="center">Aspiring Data Analyst · SQL · Python · Power BI · Tableau · Excel</h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=2800&amp;pause=1400&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=SQL+%E2%86%92+Data+Models+%E2%86%92+Power+BI;Railway+Demand+%26+Capacity;Power+BI+%26+Tableau" alt="SQL, Power BI and Tableau for railway analytics" />
+  <img width="560" src="assets/focus.svg" alt="SQL and Python for railway demand and market analysis" />
 </p>
 
 <p align="center">
@@ -14,58 +14,77 @@
 <a href="https://github.com/dhanunjaya-kd?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_MY_WORK-21262D?style=for-the-badge&amp;logo=github&amp;logoColor=22D3EE" alt="Explore my repositories" /></a>
 </p>
 
-
 ## About me
 
-I'm **K Dhanunjaya**, an aspiring Data Analyst based in India. I use SQL, Power BI, and Tableau to turn business questions into clear analyses and dashboards across customers, products, sales, and territories.
+I’m **K Dhanunjaya** from Hyderabad, India. I use **SQL and Python** to analyse data and check my calculations. My dashboards explore how railway demand changes across seasons and how data quality affects the way we read trading results.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <strong>What I build</strong><br><br>
-Business dashboards · KPI reports<br>
-SQL analyses · Relational data models
+Relational data models, Python validation checks and interactive dashboards in Power BI and Tableau.
 </td>
 <td width="50%" valign="top">
-<strong>What I'm exploring</strong><br><br>
-Advanced DAX · Python for analysis<br>
-Market data · Time-series visualization
+<strong>What I’m exploring</strong><br><br>
+Advanced DAX, pandas and time-series analysis for market data.
 </td>
 </tr>
 </table>
 
+<p align="center"><strong>Featured dashboards</strong><br>
+<a href="#irctc-railway-analytics">IRCTC Railway Analytics</a> &nbsp; · &nbsp; <a href="#marketedge-trading-performance">MarketEdge Trading Performance</a></p>
 
-## Featured project
+## [IRCTC Railway Analytics](https://github.com/dhanunjaya-kd/irctc-analytics)
 
-### IRCTC Railway Analytics
+**Where does demand put the most pressure on available seats?** I compared travel classes and seasons using PostgreSQL, Python, Power BI and Tableau. The analysis uses synthetic bookings for 768 simulated runs sampled from 19,708 scheduled runs.
 
-An analysis of seat utilisation, passenger waitlists, and booking demand using PostgreSQL and Python, with Power BI and Tableau dashboards built on shared KPI definitions.
+[![768 simulated runs, 73.5% weighted seat occupancy and 19.2% waitlist clearance](assets/railway-kpis.svg)](https://github.com/dhanunjaya-kd/irctc-analytics)
 
-| Measure | Project result |
-| :--- | :--- |
-| Sample coverage | **768 simulated runs** drawn from 19,708 scheduled runs |
-| Weighted seat occupancy | **73.5%** across all travel classes |
-| Waitlist outcome | **7,087 of 36,876 passengers (19.2%)** finished confirmed or RAC |
+### Power BI · Operations overview
 
-*Based on synthetic booking and train data; these results describe the simulation.*
-
-**Power BI · Operating overview**
+Of the 36,876 passengers who started on the waitlist, **7,087** ended up with a confirmed ticket or a Reservation Against Cancellation (RAC) ticket.
 
 [![Power BI overview of bookings, passenger demand, occupancy and cancellations](https://raw.githubusercontent.com/dhanunjaya-kd/irctc-analytics/main/power_bi/screenshots/01_overview.png)](https://github.com/dhanunjaya-kd/irctc-analytics/blob/main/power_bi/screenshots/README.md)
 
-**Tableau · Demand and capacity**
+### Tableau · Demand and capacity
+
+In summer, **AC 3-tier occupancy reached 85.8%** while AC Chair Car occupancy was **60.0%**. The heatmap shows how that gap changed across seasons.
 
 [![Tableau dashboard comparing seat occupancy by season and travel class](https://raw.githubusercontent.com/dhanunjaya-kd/irctc-analytics/main/tableau/screenshots/02_demand_capacity.png)](https://github.com/dhanunjaya-kd/irctc-analytics/blob/main/tableau/screenshots/README.md)
 
-The Tableau validation dashboard reconciles **31/31 KPIs** and **11/11 table row counts** against reference values.
+**Validation** · All 31 Tableau KPIs and all 11 table row counts matched the project’s reference values.
 
-[Full project](https://github.com/dhanunjaya-kd/irctc-analytics) · [Power BI gallery](https://github.com/dhanunjaya-kd/irctc-analytics/blob/main/power_bi/screenshots/README.md) · [Power BI setup](https://github.com/dhanunjaya-kd/irctc-analytics/blob/main/power_bi/README.md) · [Tableau gallery](https://github.com/dhanunjaya-kd/irctc-analytics/blob/main/tableau/screenshots/README.md) · [Tableau workbook (.twbx)](https://github.com/dhanunjaya-kd/irctc-analytics/blob/main/tableau/portfolio_dashboard/IRCTC_Portfolio_KPI_View.twbx)
+[Power BI gallery](https://github.com/dhanunjaya-kd/irctc-analytics/blob/main/power_bi/screenshots/README.md) · [Power BI setup](https://github.com/dhanunjaya-kd/irctc-analytics/blob/main/power_bi/README.md) · [Tableau gallery](https://github.com/dhanunjaya-kd/irctc-analytics/blob/main/tableau/screenshots/README.md) · [Tableau workbook (.twbx)](https://github.com/dhanunjaya-kd/irctc-analytics/blob/main/tableau/portfolio_dashboard/IRCTC_Portfolio_KPI_View.twbx)
+
+## [MarketEdge Trading Performance](https://github.com/dhanunjaya-kd/marketedge-powerbi-dashboard)
+
+**How reliable are the reported trading results?** I used Power Query to separate historical backtest outcomes from overlapping signal logs, then built DAX measures to compare performance by month, sector and exit type.
+
+[![505 backtest outcomes, 590 signal records and 119 repeat-key flags](assets/market-kpis.svg)](https://github.com/dhanunjaya-kd/marketedge-powerbi-dashboard)
+
+### Power BI · Dashboard gallery
+
+<table>
+<tr>
+<td width="50%" valign="top"><strong>Performance overview</strong><br><br><a href="https://raw.githubusercontent.com/dhanunjaya-kd/marketedge-powerbi-dashboard/main/screenshots/01-executive-overview.png"><img src="https://raw.githubusercontent.com/dhanunjaya-kd/marketedge-powerbi-dashboard/main/screenshots/01-executive-overview.png" width="100%" alt="MarketEdge Power BI report showing performance overview" /></a></td>
+<td width="50%" valign="top"><strong>Sector comparisons</strong><br><br><a href="https://raw.githubusercontent.com/dhanunjaya-kd/marketedge-powerbi-dashboard/main/screenshots/02-sector-intelligence.png"><img src="https://raw.githubusercontent.com/dhanunjaya-kd/marketedge-powerbi-dashboard/main/screenshots/02-sector-intelligence.png" width="100%" alt="MarketEdge Power BI report showing sector comparisons" /></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><strong>Exits and risk</strong><br><br><a href="https://raw.githubusercontent.com/dhanunjaya-kd/marketedge-powerbi-dashboard/main/screenshots/03-target-risk.png"><img src="https://raw.githubusercontent.com/dhanunjaya-kd/marketedge-powerbi-dashboard/main/screenshots/03-target-risk.png" width="100%" alt="MarketEdge Power BI report showing exits and risk" /></a></td>
+<td width="50%" valign="top"><strong>Data quality</strong><br><br><a href="https://raw.githubusercontent.com/dhanunjaya-kd/marketedge-powerbi-dashboard/main/screenshots/04-data-quality.png"><img src="https://raw.githubusercontent.com/dhanunjaya-kd/marketedge-powerbi-dashboard/main/screenshots/04-data-quality.png" width="100%" alt="MarketEdge Power BI report showing data quality" /></a></td>
+</tr>
+</table>
+
+**Data quality** · I flagged 119 records with repeated keys for review. A repeated key alone doesn’t prove a trade was duplicated. The dashboard shows historical backtest results, not verified live returns.
+
+[Explore the project](https://github.com/dhanunjaya-kd/marketedge-powerbi-dashboard) · [Power BI project](https://github.com/dhanunjaya-kd/marketedge-powerbi-dashboard/tree/main/PowerBI_Project/MarketEdge_Interview_Portfolio_Ready) · [Full-size screenshots](https://github.com/dhanunjaya-kd/marketedge-powerbi-dashboard/tree/main/screenshots)
 
 ## Toolkit
 
 <p><strong>Analyse &amp; model</strong></p>
 <p>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite" />
 <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge" alt="Excel" />
 <img src="https://img.shields.io/badge/Data_Modeling-164E63?style=for-the-badge" alt="Data modeling" />
@@ -87,7 +106,6 @@ The Tableau validation dashboard reconciles **31/31 KPIs** and **11/11 table row
 <summary><strong>Currently learning</strong></summary>
 <br>
 <p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Learning Python" />
 <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="Learning pandas" />
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&amp;logo=jupyter&amp;logoColor=white" alt="Learning Jupyter" />
 <img src="https://img.shields.io/badge/Advanced_DAX-155E75?style=for-the-badge" alt="Learning advanced DAX" />
@@ -95,10 +113,8 @@ The Tableau validation dashboard reconciles **31/31 KPIs** and **11/11 table row
 <p>Deepening my skills in data preparation, exploratory analysis, and DAX calculations.</p>
 </details>
 
-
-<p align="center"><strong>Have a business question worth exploring?</strong></p>
 <h3 align="center">Let's talk data.</h3>
-<p align="center">Analytics · Business Intelligence · Market Data Visualization</p>
+<p align="center">I’d love to hear from teams working on reporting, data quality or business intelligence.</p>
 <p align="center">
 <a href="https://www.linkedin.com/in/dhanunjayak/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:dhanunjayak14@gmail.com"><img src="https://img.shields.io/badge/EMAIL_ME-155E75?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email me" /></a>
@@ -106,9 +122,10 @@ The Tableau validation dashboard reconciles **31/31 KPIs** and **11/11 table row
 
 <h3 align="center">GitHub contribution streak</h3>
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=dhanunjaya-kd&amp;theme=transparent&amp;hide_border=true&amp;ring=22D3EE&amp;fire=22D3EE&amp;currStreakNum=22D3EE&amp;sideNums=60A5FA&amp;currStreakLabel=22D3EE&amp;dates=8B949E&amp;sideLabels=8B949E&amp;stroke=30363D&amp;card_width=550&amp;v=2" alt="Dhanunjaya’s current and longest GitHub contribution streaks" />
+  <img src="https://streak-stats.demolab.com/?user=dhanunjaya-kd&amp;theme=transparent&amp;hide_border=true&amp;ring=22D3EE&amp;fire=22D3EE&amp;currStreakNum=22D3EE&amp;sideNums=60A5FA&amp;currStreakLabel=22D3EE&amp;dates=8B949E&amp;sideLabels=8B949E&amp;stroke=30363D&amp;card_width=550&amp;disable_animations=true" alt="Dhanunjaya’s current and longest GitHub contribution streaks" />
 </p>
 
 <p align="center">
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:164E63,100:06B6D4&amp;height=90&amp;section=footer" alt="" />
 </p>
+

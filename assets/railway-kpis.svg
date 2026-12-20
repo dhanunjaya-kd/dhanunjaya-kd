@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="132" viewBox="0 0 960 132" font-family="Segoe UI, Arial, sans-serif">
+<title>768 simulated runs, 73.5% weighted occupancy, 19.2% waitlist clearance</title>
+<rect width="960" height="132" rx="14" fill="#0b2437"/>
+<path d="M320 23v86M640 23v86" stroke="#22506a" stroke-width="2"/><g text-anchor="middle"><text x="160" y="65" font-size="48" font-weight="700" fill="#73e8f6">768</text><text x="160" y="103" font-size="23" fill="#e3f2fa">Simulated runs</text></g><g text-anchor="middle"><text x="480" y="65" font-size="48" font-weight="700" fill="#70c4ff">73.5%</text><text x="480" y="103" font-size="23" fill="#e3f2fa">Weighted occupancy</text></g><g text-anchor="middle"><text x="800" y="65" font-size="48" font-weight="700" fill="#63e4c6">19.2%</text><text x="800" y="103" font-size="23" fill="#e3f2fa">Waitlist clearance</text></g>
+</svg>
