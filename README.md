@@ -16,13 +16,13 @@
 
 ## About me
 
-I’m **K Dhanunjaya** from Hyderabad, India. I use **SQL and Python** to analyse data and check my calculations. My dashboards explore how railway demand changes across seasons and how data quality affects the way we read trading results.
+I’m **K Dhanunjaya** from Hyderabad, India. I write **SQL queries** to compare bookings by route and track waitlist clearance by travel class. I use **Python** to check the results. My dashboards explore how railway demand changes across seasons and how data quality affects the way we read trading results.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <strong>What I build</strong><br><br>
-Relational data models, Python validation checks and interactive dashboards in Power BI and Tableau.
+<a href="https://github.com/dhanunjaya-kd/irctc-analytics/tree/main/sql/analysis"><strong>SQL queries</strong></a> using joins, CTEs and window functions, plus relational data models, Python validation checks and interactive Power BI and Tableau dashboards.
 </td>
 <td width="50%" valign="top">
 <strong>What I’m exploring</strong><br><br>
